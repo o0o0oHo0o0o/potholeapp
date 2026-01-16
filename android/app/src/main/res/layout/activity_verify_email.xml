@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/cream"
+    android:fitsSystemWindows="true">
+
+    <!-- Toolbar chiếm toàn bộ chiều rộng -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/blue"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Xác thực email"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:layout_gravity="center"
+            android:textStyle="bold" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Nội dung chính có margin hai bên -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="32dp">
+
+        <!-- Hình minh họa chú chó -->
+        <ImageView
+            android:id="@+id/imgDog"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:src="@drawable/logo3"
+            android:contentDescription="Dog Illustration" />
+
+        <!-- Tiêu đề xác thực -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sắp xong!"
+            android:textSize="24sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="24dp"
+            android:textStyle="bold" />
+
+        <!-- Thông báo xác thực -->
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kiểm tra hộp thư đến để nhận email xác thực đã được gửi đến dungdespam001@gmail.com"
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="8dp"
+            android:textAlignment="center" />
+
+        <!-- Mã xác thực với 6 trường nhập liệu -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:weightSum="6">
+
+            <!-- 6 EditText cho mã xác thực với màu xám, chiều cao lớn hơn và khoảng cách phù hợp -->
+            <EditText
+                android:id="@+id/etCode1"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:backgroundTint="@color/gray"
+                android:background="@drawable/rounded_edittext_with_border"
+                android:gravity="center"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:hint="_"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/etCode2"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:backgroundTint="@color/gray"
+                android:background="@drawable/rounded_edittext_with_border"
+                android:gravity="center"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:hint="_"
+                android:textColorHint="@color/white"/>
+
+            <EditText
+                android:id="@+id/etCode3"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:backgroundTint="@color/gray"
+                android:background="@drawable/rounded_edittext_with_border"
+                android:gravity="center"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:hint="_"
+                android:textColorHint="@color/white"/>
+
+            <EditText
+                android:id="@+id/etCode4"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:backgroundTint="@color/gray"
+                android:background="@drawable/rounded_edittext_with_border"
+                android:gravity="center"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:hint="_"
+                android:textColorHint="@color/white"/>
+
+            <EditText
+                android:id="@+id/etCode5"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:backgroundTint="@color/gray"
+                android:background="@drawable/rounded_edittext_with_border"
+                android:gravity="center"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:hint="_"
+                android:textColorHint="@color/white"/>
+
+            <EditText
+                android:id="@+id/etCode6"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:backgroundTint="@color/gray"
+                android:background="@drawable/rounded_edittext_with_border"
+                android:gravity="center"
+                android:inputType="number"
+                android:maxLength="1"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:hint="_"
+                android:textColorHint="@color/white"/>
+        </LinearLayout>
+
+        <!-- Button Xác nhận mã -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnVerifyCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Xác nhận mã"
+            android:textColor="@color/white"
+            android:background="@drawable/rounded_button_blue"
+            android:layout_marginTop="24dp" />
+    </LinearLayout>
+</LinearLayout>

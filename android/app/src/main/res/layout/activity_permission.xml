@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream"
+    android:padding="16dp">
+
+    <!-- Hình ảnh chú chó -->
+    <ImageView
+        android:id="@+id/imgDog"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/logo3"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="70dp"/>
+
+    <!-- LinearLayout để căn chỉnh các TextView -->
+    <LinearLayout
+        android:id="@+id/textContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@id/imgDog"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true">
+
+        <!-- Tiêu đề yêu cầu quyền truy cập -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cho phép chúng tôi truy cập vị trí chính xác của bạn"
+            android:textSize="24sp"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+        <!-- Mô tả quyền truy cập -->
+
+        <ImageView
+            android:id="@+id/frame"
+            android:layout_width="match_parent"
+            android:layout_height="101dp"
+            android:layout_centerHorizontal="true"
+            android:src="@drawable/frame2" />
+
+        <!-- Mô tả thêm -->
+        <TextView
+            android:id="@+id/tvAdditionalInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="Ấn tiếp tục và sau đó ấn Cho phép trong khi sử dụng ứng dụng."
+            android:textColor="@color/blue"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+    <!-- Nút Tiếp tục -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnContinue"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Tiếp tục"
+        android:textSize="16dp"
+        android:textColor="@color/cream"
+        android:background="@drawable/rounded_button_blue"
+        android:layout_below="@id/textContainer"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Ghi chú phía dưới -->
+    <TextView
+        android:id="@+id/tvNote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nếu nhấn Tiếp tục, bạn đã đồng ý với chính sách và điều khoản sử dụng của chúng tôi"
+        android:textSize="16sp"
+        android:textColor="@color/blue"
+        android:layout_below="@id/btnContinue"
+        android:layout_marginTop="12dp"
+        android:layout_centerHorizontal="true"
+        android:gravity="center"/>
+
+</RelativeLayout>

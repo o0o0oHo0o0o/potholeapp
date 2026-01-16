@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Theme chính của ứng dụng kế thừa từ Material3 -->
+    <style name="Theme.DoAn" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+</resources>

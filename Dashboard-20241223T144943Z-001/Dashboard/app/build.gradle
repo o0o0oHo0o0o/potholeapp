@@ -1,0 +1,81 @@
+plugins {
+    alias(libs.plugins.android.application)
+
+    id 'org.springframework.boot' version '3.1.4'
+    id 'io.spring.dependency-management' version '1.1.0'
+}
+tasks.withType(Copy) {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+
+android {
+    namespace 'com.example.dashboard'
+    compileSdk 35
+1
+    defaultConfig {
+        applicationId "com.example.dashboard"
+        minSdk 31
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    packagingOptions {
+        exclude 'META-INF/DEPENDENCIES'
+        exclude 'META-INF/NOTICE'
+        exclude 'META-INF/LICENSE'
+        exclude 'META-INF/LICENSE.txt'
+        exclude 'META-INF/NOTICE.txt'
+        exclude 'META-INF/LICENSE.md'
+        exclude 'META-INF/NOTICE.md'
+        exclude 'META-INF/web-fragment.xml'
+        exclude 'META-INF/spring.schemas'
+        exclude 'META-INF/spring.handlers'
+        exclude 'META-INF/INDEX.LIST'
+        exclude 'META-INF/spring.tooling'
+        exclude 'META-INF/notice.txt'// Loại bỏ file gây lỗi
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+
+dependencies {
+
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    implementation libs.storage
+    implementation libs.storage
+    implementation libs.support.annotations
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+    implementation libs.mpandroidchart
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation libs.gson
+    // Spring Boot Starter
+
+    // MySQL Driver
+    implementation 'mysql:mysql-connector-java:8.0.33'
+    // Test Dependencies (Optional)
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+
+
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+
+}
+

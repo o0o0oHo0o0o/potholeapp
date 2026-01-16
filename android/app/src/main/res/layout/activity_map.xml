@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".MainActivity">
+
+    <!-- MapView for displaying the map -->
+    <com.mapbox.maps.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <!-- Maneuver view, initially hidden -->
+    <com.mapbox.navigation.ui.maneuver.view.MapboxManeuverView
+        android:id="@+id/maneuverView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="4dp"
+        android:visibility="gone"
+        android:layout_margin="6dp"/>
+
+    <!-- Search input field -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/searchLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="48dp"
+        android:layout_below="@id/maneuverView"
+        android:elevation="4dp"
+        android:hint="Search"
+        app:boxCornerRadiusTopStart="20dp"
+        app:boxCornerRadiusTopEnd="20dp"
+        app:boxCornerRadiusBottomStart="20dp"
+        app:boxCornerRadiusBottomEnd="20dp"
+        app:boxStrokeWidthFocused="0dp"
+        app:boxStrokeWidth="0dp"
+        app:startIconDrawable="@drawable/baseline_search_24"
+        app:endIconMode="clear_text"
+        style="@style/Widget.Material3.TextInputLayout.FilledBox.Dense">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/searchET"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Search Results view, initially hidden -->
+    <com.mapbox.search.ui.view.SearchResultsView
+        android:id="@+id/search_results_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"
+        android:elevation="4dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="22dp"
+        android:layout_below="@id/searchLayout"/>
+
+    <!-- Sound button -->
+    <com.mapbox.navigation.ui.voice.view.MapboxSoundButton
+        android:id="@+id/soundButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_below="@id/searchLayout"/>
+
+    <!-- Set route button at the bottom -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/setRoute"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="20dp"
+        android:text="Dẫn đường"/>
+
+    <Button
+        android:id="@+id/focusLocation"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_above="@id/zoomControls"
+        android:layout_alignParentEnd="true"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginVertical="0dp"
+        android:background="@drawable/location"
+        android:backgroundTint="@android:color/transparent"
+        android:contentDescription="Setting Button" />
+    <Button
+        android:id="@+id/btnCancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Thoát chỉ dẫn"
+        android:layout_below="@+id/soundButton"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"/>
+    <TextView
+        android:id="@+id/warningTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="15sp"
+        android:background="@drawable/rounded_edittext_with_border"
+        android:layout_alignParentEnd="false"
+        android:layout_margin="16dp"
+        android:layout_below="@id/search_results_view"
+        android:gravity="center"
+        android:padding="8dp"
+        />
+    <TextView
+        android:id="@+id/networkStatusView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/maneuverView"
+        android:background="@color/warning_red"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="Không có kết nối mạng"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <!-- Cũng có thể thêm một indicator nhỏ ở góc để hiển thị trạng thái mạng -->
+    <ImageView
+        android:id="@+id/networkStatusIndicator"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/network_indicator_background"
+        android:src="@drawable/ic_network_check"
+        android:visibility="gone" />
+    <Spinner
+        android:id="@+id/filterSpinner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="0dp"
+        android:layout_alignParentEnd="false"
+        android:layout_above="@+id/setting"
+        android:entries="@array/filter_options"
+        android:paddingVertical="4dp"
+        android:background="@drawable/rounded_edittext_with_border"
+        />
+
+    <Button
+        android:id="@+id/setting"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_above="@id/setRoute"
+        android:layout_alignParentEnd="false"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginVertical="8dp"
+        android:layout_marginBottom="4dp"
+        android:background="@drawable/settings"
+        android:backgroundTint="@android:color/transparent"
+        android:contentDescription="Setting Button" />
+
+    <!-- Zoom Controls -->
+    <LinearLayout
+        android:id="@+id/zoomControls"
+        android:layout_width="48dp"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/setRoute"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="16dp"
+        android:background="@drawable/zoom_control_background"
+        android:orientation="vertical"
+        android:padding="2dp">
+
+        <!-- Zoom In Button -->
+        <ImageButton
+            android:id="@+id/zoomInButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_zoom_in"
+            android:contentDescription="Zoom In"
+            android:scaleType="centerInside"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/gray" />
+
+        <!-- Zoom Out Button -->
+        <ImageButton
+            android:id="@+id/zoomOutButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_zoom_out"
+            android:contentDescription="Zoom Out"
+            android:scaleType="centerInside"/>
+    </LinearLayout>
+
+
+</RelativeLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <string name="app_name">DoAn</string>
+    <!-- Phải có Web Client ID, không phải Android Client ID -->
+    <string name="default_web_client_id">552925816877-7nafc241f28b9v6sugit3avp5n22h4lc.apps.googleusercontent.com</string>
+    <string name="mapbox_access_token">sk.eyJ1Ijoiemhhb2t1MTIzIiwiYSI6ImNtNGR3NGh0YTBveXUya3M4NDBvaWRnMWQifQ.CXL_LMjCQmuSA0EdYBQMxw</string>
+    <string-array name="filter_options">
+        <item>Tất cả</item>
+        <item>Mức độ 1</item>
+        <item>Mức độ 2</item>
+        <item>Mức độ 3</item>
+        <item>Tìm theo ngày</item>
+<!--        <item>Tìm theo Email</item>-->
+    </string-array>
+</resources>
+

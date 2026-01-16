@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "552925816877",
+    "project_id": "potholeapp-61904",
+    "storage_bucket": "potholeapp-61904.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552925816877:android:7b03cfe871d55f42d5b0a4",
+        "android_client_info": {
+          "package_name": "com.example.doan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "552925816877-rb0ri4h1iiiere1smvn4ujjvivb273lr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.doan",
+            "certificate_hash": "841a722a93da2aace12450a9e032339c6d886149"
+          }
+        },
+        {
+          "client_id": "552925816877-7nafc241f28b9v6sugit3avp5n22h4lc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAodVHhHtf_lUqB230o1CuOrO9fyeFCP8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "552925816877-7nafc241f28b9v6sugit3avp5n22h4lc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

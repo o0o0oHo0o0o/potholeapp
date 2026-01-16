@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/blue"
+    android:fitsSystemWindows="true">
+
+    <!-- Toolbar -->
+
+    <!-- Layout chứa nội dung với margin hai bên -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <!-- EditText Email -->
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="177dp"
+            android:layout_height="175dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/logo2" />
+        <EditText
+            android:id="@+id/etFullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/rounded_edittext_with_border"
+            android:hint="Họ và tên"
+            android:padding="12dp"
+            android:textColorHint="@color/hint_text_color"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/rounded_edittext_with_border"
+            android:hint="Email"
+            android:padding="12dp"
+            android:textColorHint="@color/hint_text_color"/>
+
+        <!-- EditText Mật Khẩu -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/rounded_edittext_with_border"
+            android:hint="Mật Khẩu"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColorHint="@color/hint_text_color"/>
+
+        <!-- EditText Xác nhận mật khẩu -->
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/rounded_edittext_with_border"
+            android:hint="Xác nhận mật khẩu"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColorHint="@color/hint_text_color"/>
+
+        <!-- Button Xác nhận -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnConfirm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/rounded_button_cream"
+            android:text="Xác nhận"
+            android:textColor="@color/blue" />
+
+        <!-- TextView Đã có tài khoản -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:text="Đã có tài khoản. "
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvLoginNow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:text="Đăng nhập ngay"
+            android:textColor="@color/cream"
+            android:textSize="14sp" />
+
+        <!-- Button Đăng nhập bằng Google -->
+        <LinearLayout
+            android:id="@+id/btnGoogleSignup"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/rounded_button_gray"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <ImageView
+                android:id="@+id/iconGoogle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Google Icon"
+                android:src="@drawable/ic_google" />
+
+            <TextView
+                android:id="@+id/btnGoogleLoginText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="8dp"
+                android:text="Đăng kí bằng Google"
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

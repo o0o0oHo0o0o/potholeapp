@@ -1,0 +1,18 @@
+GET https://uitmobi.onrender.com/api/potholes/count-by-size-and-email?email=v1n5Iz5B&size=RLf7gdU2
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2024-12-23T171151.500.json
+
+###
+
+GET https://uitmobi.onrender.com/api/potholes/count-by-size?size=nqSxCzqa
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2024-12-23T171133.500.json
+
+###
+
